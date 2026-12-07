@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Кот Кузя",
+    "place": "Последний раз видели на улице Бакунина",
+    "photo": "/kuzya.jpg",
+    "email": "kuzya@example.com"
+  },
+  {
+    "name": "Собака Чара",
+    "place": "Последний раз видели рядом с парком",
+    "photo": "/chara.jpg",
+    "email": "chara@example.com"
+  }
+]
